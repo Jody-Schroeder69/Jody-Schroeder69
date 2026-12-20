@@ -1,16 +1,26 @@
-## Hi there 👋
+# Morning, I'm Jody-Schroeder69 🐛
 
-<!--
-**Jody-Schroeder69/Jody-Schroeder69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist · Fixing bugs and making coffee
 
-Here are some ideas to get you started:
+> Yo — Android developer • Scala • learning Russian & Turkish • skiing 🛠️ 🔐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** Rust & Linux, C#, R, C++ & Python, Rust & WebAssembly, Java
+
+### Quick intro
+
+- 🔭 Currently building an open-source library
+- 🌱 Learning Slovak and Portuguese
+
+### Spoken languages
+
+- Native Mandarin, learning Croatian
+
+### Currently
+
+- 🧪 Exploring performance
+- 🔨 Building a parser for an obscure format
+
+### Beyond code
+
+- Never far from trail running
+- Trying to keep the plants alive
